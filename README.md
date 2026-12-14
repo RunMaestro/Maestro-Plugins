@@ -13,7 +13,7 @@ A plugin is one folder with a `plugin.json` manifest. It can be data only (theme
 
 ## Contributing
 
-Open a pull request. CodeRabbit and Greptile review each one. Resolve or answer their comments before you ask a person to review.
+Open a pull request. CodeRabbit reviews each one. Resolve or answer its comments before you ask a person to review.
 
 Report a security problem through [private vulnerability reporting](https://github.com/RunMaestro/Maestro-Plugins/security/advisories/new), not a public issue.
 
